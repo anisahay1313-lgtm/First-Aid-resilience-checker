@@ -1,0 +1,8 @@
+{
+  "name": "First Aid resilience checker 1.0",
+  "description": "An interactive, scenario-based first aid checker that helps adults understand how prepared they are to recognise and respond to everyday first aid emergencies. It explores knowledge, confidence and the bystander effect, identifying what might stop someone from stepping in to help. Based on their responses, users receive personalised feedback and recommendations for further learning using trusted British Red Cross Everyday First Aid resources. All first aid guidance comes exclusively from official British Red Cross resources or approved uploaded materials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

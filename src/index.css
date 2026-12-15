@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+
+  --color-brc-red: #ee2a24;
+  --color-brc-mercer: #d0011b;
+  --color-brc-darkred: #9d1f21;
+  --color-brc-claret: #7d1c23;
+  --color-brc-shadow: #1d1a1c;
+  --color-brc-flagwhite: #f6f6f6;
+  --color-brc-foggrey: #d7d8d7;
+  --color-brc-teal: #287286;
+  --color-brc-amber: #c97b00;
+  --color-brc-darkgreen: #046b2e;
+  --color-brc-coral: #e95351;
+  --color-brc-lightred: #fdf3f2;
+  --color-brc-softred: #fce8e7;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f6f6f6;
+  color: #1d1a1c;
+  -webkit-font-smoothing: antialiased;
+}
+
+
